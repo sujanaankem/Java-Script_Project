@@ -1,0 +1,120 @@
+/* General page styling */
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f4f8;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Headings */
+h1 {
+  color: #2c3e50;
+  margin-top: 20px;
+}
+
+h3 {
+  color: #34495e;
+  margin-bottom: 30px;
+}
+
+h2 {
+  color: #2c3e50;
+  margin-bottom: 15px;
+}
+
+/* Form container */
+div {
+  background: #ffffff;
+  padding: 25px 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  width: 350px;
+}
+
+/* Labels and inputs */
+label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+  color: #333;
+}
+
+input, select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+input:focus, select:focus {
+  border-color: #0078d7;
+  outline: none;
+  box-shadow: 0 0 5px rgba(0,120,215,0.3);
+}
+
+/* Button styling */
+button {
+  margin-top: 20px;
+  width: 100%;
+  padding: 12px;
+  background-color: #0078d7;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #005a9e;
+}
+
+/* Feedback div */
+#divSubmit {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #27ae60;
+  font-weight: bold;
+  text-align: center;
+}
+#divLogin{
+margin-top: 40px;
+}
+.container {
+    height: 300px;
+    width: 1000px;
+      display: flex;              /* Arrange children side by side */
+      justify-content: space-around;
+      align-items: center;
+      padding: 20px;
+      background: #f0f4f8;
+      border-radius: 10px;
+    }
+
+    .box {
+      width: 230px;
+      height: 215px;
+      border-radius: 8px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-weight: bold;
+      color: #fff;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      transition: transform 0.3s ease;
+    }
+
+    .box:hover {
+      transform: scale(1.1);
+    }
+
+    .box1 { background: linear-gradient(135deg, #74ebd5, #9face6); }
+    .box1 { background: linear-gradient(135deg, #74ebd5, #9face6); }
+    .box1 { background: linear-gradient(135deg, #74ebd5, #9face6); }
